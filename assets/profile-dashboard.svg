@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1450" viewBox="0 0 1024 1450" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1480" viewBox="0 0 1024 1480" role="img" aria-labelledby="title desc">
 <title id="title">Amit Chauhan — GitHub Profile</title><desc id="desc">Dark green GitHub portfolio dashboard featuring projects, experience, tech stack, GitHub activity, language analytics, trophies and contact links.</desc>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030907"/><stop offset="1" stop-color="#07120c"/></linearGradient>
