@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1830" viewBox="0 0 1024 1830" role="img" aria-labelledby="title desc">
+<title id="title">Amit Chauhan — GitHub Profile</title><desc id="desc">A dark green terminal-inspired GitHub profile dashboard for Amit Chauhan, with featured project slots, experience, technology stack, and GitHub signal.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030907"/><stop offset="1" stop-color="#07140d"/></linearGradient>
+  <linearGradient id="green" x1="0" x2="1"><stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#17452a" stroke-width="1" opacity=".32"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="1024" height="1830" rx="22" fill="url(#bg)"/><rect width="1024" height="1830" rx="22" fill="url(#grid)"/><rect x="15" y="15" width="994" height="1800" rx="18" fill="none" stroke="#245b37" stroke-width="1.5"/>
+<text x="42" y="52" fill="#7e9b88" font-size="16" font-weight="500" font-family="ui-monospace,monospace" text-anchor="start">~/profile/README.md</text>
+<text x="980" y="52" fill="#4ade80" font-size="14" font-weight="700" font-family="ui-monospace,monospace" text-anchor="end">● PROFILE ACTIVE</text>
+<rect x="32" y="76" width="960" height="286" rx="20" fill="#06110b" stroke="#287a45" stroke-width="1.5"/>
+<text x="62" y="126" fill="url(#green)" font-size="52" font-weight="900" font-family="ui-monospace,monospace" text-anchor="start">HELLO, WORLD.</text>
+<text x="62" y="185" fill="#f0fdf4" font-size="43" font-weight="800" font-family="Inter,Arial,sans-serif" text-anchor="start">I'm Amit Chauhan</text>
+<text x="64" y="226" fill="#4ade80" font-size="20" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">AI/ML   ×   SOFTWARE ENGINEERING   ×   ECE</text>
+<text x="64" y="265" fill="#b7c8bc" font-size="18" font-weight="400" font-family="Inter,Arial,sans-serif" text-anchor="start">Building intelligent systems, useful products, and things that ship.</text>
+<rect x="62" y="294" width="174" height="42" rx="9" fill="#0a1a10" stroke="#287a45" stroke-width="1.5"/><text x="149" y="321" fill="#b9f5cd" font-size="14" font-weight="700" font-family="ui-monospace,monospace" text-anchor="middle">↗  PORTFOLIO</text>
+<rect x="250" y="294" width="174" height="42" rx="9" fill="#0a1a10" stroke="#287a45" stroke-width="1.5"/><text x="337" y="321" fill="#b9f5cd" font-size="14" font-weight="700" font-family="ui-monospace,monospace" text-anchor="middle">in  LINKEDIN</text>
+<rect x="438" y="294" width="144" height="42" rx="9" fill="#0a1a10" stroke="#287a45" stroke-width="1.5"/><text x="510" y="321" fill="#b9f5cd" font-size="14" font-weight="700" font-family="ui-monospace,monospace" text-anchor="middle">✉  EMAIL</text>
+<rect x="660" y="105" width="300" height="218" rx="15" fill="#020805" stroke="#287a45" stroke-width="1.5"/>
+<circle cx="683" cy="128" r="6" fill="#fb7185"/><circle cx="704" cy="128" r="6" fill="#facc15"/><circle cx="725" cy="128" r="6" fill="#4ade80"/>
+<line x1="678" y1="148" x2="942" y2="148" stroke="#20452d" stroke-width="1"/>
+<text x="684" y="178" fill="#4ade80" font-size="17" font-weight="700" font-family="ui-monospace,monospace" text-anchor="start">$ whoami</text>
+<text x="684" y="202" fill="#d5e5da" font-size="16" font-weight="500" font-family="ui-monospace,monospace" text-anchor="start">amit_chauhan</text>
+<text x="684" y="235" fill="#4ade80" font-size="16" font-weight="700" font-family="ui-monospace,monospace" text-anchor="start">$ focus --domains</text>
+<text x="684" y="258" fill="#d5e5da" font-size="14" font-weight="500" font-family="ui-monospace,monospace" text-anchor="start">AI/ML  GenAI  Full Stack  ECE</text>
+<text x="684" y="289" fill="#4ade80" font-size="16" font-weight="700" font-family="ui-monospace,monospace" text-anchor="start">$ status</text>
+<text x="684" y="311" fill="#d5e5da" font-size="14" font-weight="500" font-family="ui-monospace,monospace" text-anchor="start">Building. Learning. Shipping. ▌</text>
+<rect x="32" y="386" width="228" height="65" rx="12" fill="#08170e" stroke="#245b37" stroke-width="1.5"/>
+<text x="64" y="426" fill="#4ade80" font-size="25" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">◉</text>
+<text x="100" y="425" fill="#eef9f1" font-size="17" font-weight="800" font-family="Inter,Arial,sans-serif" text-anchor="start">AI / ML</text>
+<rect x="275" y="386" width="228" height="65" rx="12" fill="#08170e" stroke="#245b37" stroke-width="1.5"/>
+<text x="307" y="426" fill="#4ade80" font-size="25" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">&lt;/&gt;</text>
+<text x="343" y="425" fill="#eef9f1" font-size="14" font-weight="800" font-family="Inter,Arial,sans-serif" text-anchor="start">SOFTWARE ENGINEERING</text>
+<rect x="518" y="386" width="228" height="65" rx="12" fill="#08170e" stroke="#245b37" stroke-width="1.5"/>
+<text x="550" y="426" fill="#4ade80" font-size="25" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">▦</text>
+<text x="586" y="425" fill="#eef9f1" font-size="17" font-weight="800" font-family="Inter,Arial,sans-serif" text-anchor="start">ECE / TELECOM</text>
+<rect x="761" y="386" width="228" height="65" rx="12" fill="#08170e" stroke="#245b37" stroke-width="1.5"/>
+<text x="793" y="426" fill="#4ade80" font-size="25" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">◈</text>
+<text x="829" y="425" fill="#eef9f1" font-size="17" font-weight="800" font-family="Inter,Arial,sans-serif" text-anchor="start">OPEN SOURCE</text>
+<rect x="32" y="470" width="228" height="82" rx="12" fill="#07130c" stroke="#245b37" stroke-width="1.5"/>
+<text x="52" y="510" fill="#4ade80" font-size="28" font-weight="900" font-family="ui-monospace,monospace" text-anchor="start">03+</text>
+<text x="52" y="535" fill="#8da595" font-size="12" font-weight="700" font-family="ui-monospace,monospace" text-anchor="start">CORE DOMAINS</text>
+<rect x="275" y="470" width="228" height="82" rx="12" fill="#07130c" stroke="#245b37" stroke-width="1.5"/>
+<text x="295" y="510" fill="#4ade80" font-size="28" font-weight="900" font-family="ui-monospace,monospace" text-anchor="start">15+</text>
+<text x="295" y="535" fill="#8da595" font-size="12" font-weight="700" font-family="ui-monospace,monospace" text-anchor="start">TECHNOLOGIES</text>
+<rect x="518" y="470" width="228" height="82" rx="12" fill="#07130c" stroke="#245b37" stroke-width="1.5"/>
+<text x="538" y="510" fill="#4ade80" font-size="28" font-weight="900" font-family="ui-monospace,monospace" text-anchor="start">∞</text>
+<text x="538" y="535" fill="#8da595" font-size="12" font-weight="700" font-family="ui-monospace,monospace" text-anchor="start">IDEAS TO BUILD</text>
+<rect x="761" y="470" width="228" height="82" rx="12" fill="#07130c" stroke="#245b37" stroke-width="1.5"/>
+<text x="781" y="510" fill="#4ade80" font-size="28" font-weight="900" font-family="ui-monospace,monospace" text-anchor="start">01</text>
+<text x="781" y="535" fill="#8da595" font-size="12" font-weight="700" font-family="ui-monospace,monospace" text-anchor="start">MISSION: SHIP</text>
+<text x="42" y="610" fill="#4ade80" font-size="23" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">01  /</text><text x="112" y="610" fill="#f0fdf4" font-size="23" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">FEATURED PROJECTS</text><line x1="445" y1="603" x2="982" y2="603" stroke="#287a45" stroke-width="2"/>
+<text x="42" y="635" fill="#93a79a" font-size="14" font-weight="400" font-family="Inter,Arial,sans-serif" text-anchor="start">Selected builds across AI, product engineering, and telecom automation.</text>
+<rect x="42" y="660" width="460" height="112" rx="13" fill="#07140c" stroke="#245b37" stroke-width="1.5"/>
+<text x="62" y="687" fill="#4ade80" font-size="12" font-weight="700" font-family="ui-monospace,monospace" text-anchor="start">// AI / ENGINEERING BUILD</text>
+<text x="62" y="720" fill="#e4f0e7" font-size="19" font-weight="800" font-family="Inter,Arial,sans-serif" text-anchor="start">Featured project slot</text>
+<text x="62" y="746" fill="#94a79a" font-size="13" font-weight="400" font-family="Inter,Arial,sans-serif" text-anchor="start">Repository to be selected</text>
+<text x="472" y="748" fill="#4ade80" font-size="20" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">↗</text>
+<rect x="522" y="660" width="460" height="112" rx="13" fill="#07140c" stroke="#245b37" stroke-width="1.5"/>
+<text x="542" y="687" fill="#4ade80" font-size="12" font-weight="700" font-family="ui-monospace,monospace" text-anchor="start">// PRODUCT / FULL STACK</text>
+<text x="542" y="720" fill="#e4f0e7" font-size="19" font-weight="800" font-family="Inter,Arial,sans-serif" text-anchor="start">Featured project slot</text>
+<text x="542" y="746" fill="#94a79a" font-size="13" font-weight="400" font-family="Inter,Arial,sans-serif" text-anchor="start">Repository to be selected</text>
+<text x="952" y="748" fill="#4ade80" font-size="20" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">↗</text>
+<rect x="42" y="790" width="460" height="112" rx="13" fill="#07140c" stroke="#245b37" stroke-width="1.5"/>
+<text x="62" y="817" fill="#4ade80" font-size="12" font-weight="700" font-family="ui-monospace,monospace" text-anchor="start">// RESEARCH BUILD</text>
+<text x="62" y="850" fill="#e4f0e7" font-size="19" font-weight="800" font-family="Inter,Arial,sans-serif" text-anchor="start">Featured project slot</text>
+<text x="62" y="876" fill="#94a79a" font-size="13" font-weight="400" font-family="Inter,Arial,sans-serif" text-anchor="start">Repository to be selected</text>
+<text x="472" y="878" fill="#4ade80" font-size="20" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">↗</text>
+<rect x="522" y="790" width="460" height="112" rx="13" fill="#07140c" stroke="#245b37" stroke-width="1.5"/>
+<text x="542" y="817" fill="#4ade80" font-size="12" font-weight="700" font-family="ui-monospace,monospace" text-anchor="start">// TELECOM / AUTOMATION</text>
+<text x="542" y="850" fill="#e4f0e7" font-size="19" font-weight="800" font-family="Inter,Arial,sans-serif" text-anchor="start">Featured project slot</text>
+<text x="542" y="876" fill="#94a79a" font-size="13" font-weight="400" font-family="Inter,Arial,sans-serif" text-anchor="start">Repository to be selected</text>
+<text x="952" y="878" fill="#4ade80" font-size="20" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">↗</text>
+<text x="42" y="952" fill="#4ade80" font-size="23" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">02  /</text><text x="112" y="952" fill="#f0fdf4" font-size="23" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">EXPERIENCE &amp; RESEARCH</text><line x1="445" y1="945" x2="982" y2="945" stroke="#287a45" stroke-width="2"/>
+<text x="42" y="978" fill="#93a79a" font-size="14" font-weight="400" font-family="Inter,Arial,sans-serif" text-anchor="start">Engineering across applied AI, product development, and telecom systems.</text>
+<rect x="42" y="1000" width="940" height="250" rx="14" fill="#07130c" stroke="#245b37" stroke-width="1.5"/>
+<circle cx="75" cy="1035" r="7" fill="#4ade80"/>
+<line x1="75" y1="1042" x2="75" y2="1083" stroke="#287a45" stroke-width="2"/>
+<text x="112" y="1040" fill="#effaf2" font-size="19" font-weight="800" font-family="Inter,Arial,sans-serif" text-anchor="start">C-DOT</text>
+<text x="350" y="1040" fill="#668775" font-size="20" font-weight="400" font-family="Inter,Arial,sans-serif" text-anchor="start">|</text>
+<text x="390" y="1040" fill="#d6e5da" font-size="18" font-weight="500" font-family="Inter,Arial,sans-serif" text-anchor="start">SDE Intern</text>
+<rect x="808" y="1015" width="174" height="34" rx="8" fill="#0c1510" stroke="#557364" stroke-width="1.5"/>
+<text x="895" y="1037" fill="#b8c9be" font-size="12" font-weight="700" font-family="ui-monospace,monospace" text-anchor="middle">MODE TO CONFIRM</text>
+<circle cx="75" cy="1088" r="7" fill="#4ade80"/>
+<line x1="75" y1="1095" x2="75" y2="1136" stroke="#287a45" stroke-width="2"/>
+<text x="112" y="1093" fill="#effaf2" font-size="19" font-weight="800" font-family="Inter,Arial,sans-serif" text-anchor="start">BITS Pilani</text>
+<text x="350" y="1093" fill="#668775" font-size="20" font-weight="400" font-family="Inter,Arial,sans-serif" text-anchor="start">|</text>
+<text x="390" y="1093" fill="#d6e5da" font-size="18" font-weight="500" font-family="Inter,Arial,sans-serif" text-anchor="start">Research Intern</text>
+<rect x="874" y="1068" width="108" height="34" rx="8" fill="#092315" stroke="#22c55e" stroke-width="1.5"/>
+<text x="928" y="1090" fill="#4ade80" font-size="12" font-weight="700" font-family="ui-monospace,monospace" text-anchor="middle">REMOTE</text>
+<circle cx="75" cy="1141" r="7" fill="#4ade80"/>
+<line x1="75" y1="1148" x2="75" y2="1189" stroke="#287a45" stroke-width="2"/>
+<text x="112" y="1146" fill="#effaf2" font-size="19" font-weight="800" font-family="Inter,Arial,sans-serif" text-anchor="start">Genospark</text>
+<text x="350" y="1146" fill="#668775" font-size="20" font-weight="400" font-family="Inter,Arial,sans-serif" text-anchor="start">|</text>
+<text x="390" y="1146" fill="#d6e5da" font-size="18" font-weight="500" font-family="Inter,Arial,sans-serif" text-anchor="start">Next.js Intern</text>
+<rect x="808" y="1121" width="174" height="34" rx="8" fill="#0c1510" stroke="#557364" stroke-width="1.5"/>
+<text x="895" y="1143" fill="#b8c9be" font-size="12" font-weight="700" font-family="ui-monospace,monospace" text-anchor="middle">MODE TO CONFIRM</text>
+<circle cx="75" cy="1194" r="7" fill="#4ade80"/>
+<text x="112" y="1199" fill="#effaf2" font-size="19" font-weight="800" font-family="Inter,Arial,sans-serif" text-anchor="start">IIIT Allahabad</text>
+<text x="350" y="1199" fill="#668775" font-size="20" font-weight="400" font-family="Inter,Arial,sans-serif" text-anchor="start">|</text>
+<text x="390" y="1199" fill="#d6e5da" font-size="18" font-weight="500" font-family="Inter,Arial,sans-serif" text-anchor="start">Deep Learning Research Intern</text>
+<rect x="808" y="1174" width="174" height="34" rx="8" fill="#0c1510" stroke="#557364" stroke-width="1.5"/>
+<text x="895" y="1196" fill="#b8c9be" font-size="12" font-weight="700" font-family="ui-monospace,monospace" text-anchor="middle">MODE TO CONFIRM</text>
+<text x="42" y="1298" fill="#4ade80" font-size="23" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">03  /</text><text x="112" y="1298" fill="#f0fdf4" font-size="23" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">TECH STACK</text><line x1="445" y1="1291" x2="982" y2="1291" stroke="#287a45" stroke-width="2"/>
+<text x="42" y="1324" fill="#93a79a" font-size="14" font-weight="400" font-family="Inter,Arial,sans-serif" text-anchor="start">A practical toolkit spanning software, ML, data, and systems.</text>
+<rect x="42" y="1345" width="455" height="115" rx="12" fill="#07140c" stroke="#245b37" stroke-width="1.5"/>
+<text x="64" y="1376" fill="#4ade80" font-size="13" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">LANGUAGES</text>
+<text x="64" y="1414" fill="#d7e6db" font-size="16" font-weight="500" font-family="ui-monospace,monospace" text-anchor="start">Python   •   C++   •   JavaScript   •   TypeScript   •   SQL</text>
+<rect x="527" y="1345" width="455" height="115" rx="12" fill="#07140c" stroke="#245b37" stroke-width="1.5"/>
+<text x="549" y="1376" fill="#4ade80" font-size="13" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">AI / ML</text>
+<text x="549" y="1414" fill="#d7e6db" font-size="16" font-weight="500" font-family="ui-monospace,monospace" text-anchor="start">PyTorch   •   TensorFlow   •   Transformers   •   OpenCV</text>
+<rect x="42" y="1475" width="455" height="115" rx="12" fill="#07140c" stroke="#245b37" stroke-width="1.5"/>
+<text x="64" y="1506" fill="#4ade80" font-size="13" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">WEB &amp; BACKEND</text>
+<text x="64" y="1544" fill="#d7e6db" font-size="16" font-weight="500" font-family="ui-monospace,monospace" text-anchor="start">Next.js   •   React   •   Node.js   •   Express   •   Prisma</text>
+<rect x="527" y="1475" width="455" height="115" rx="12" fill="#07140c" stroke="#245b37" stroke-width="1.5"/>
+<text x="549" y="1506" fill="#4ade80" font-size="13" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">DATA &amp; INFRA</text>
+<text x="549" y="1544" fill="#d7e6db" font-size="16" font-weight="500" font-family="ui-monospace,monospace" text-anchor="start">FAISS   •   Docker   •   MySQL   •   Git   •   Linux</text>
+<rect x="42" y="1605" width="940" height="90" rx="12" fill="#07140c" stroke="#245b37" stroke-width="1.5"/>
+<text x="64" y="1636" fill="#4ade80" font-size="13" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">ECE / NETWORKS</text>
+<text x="64" y="1674" fill="#d7e6db" font-size="16" font-weight="500" font-family="ui-monospace,monospace" text-anchor="start">DSP   •   Verilog   •   IPsec/IKEv2   •   Telecom</text>
+<text x="42" y="1742" fill="#4ade80" font-size="23" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">04  /</text><text x="112" y="1742" fill="#f0fdf4" font-size="23" font-weight="800" font-family="ui-monospace,monospace" text-anchor="start">GITHUB SIGNAL</text><line x1="445" y1="1735" x2="982" y2="1735" stroke="#287a45" stroke-width="2"/>
+<rect x="42" y="1765" width="940" height="70" rx="12" fill="#07130c" stroke="#245b37" stroke-width="1.5"/>
+<text x="66" y="1795" fill="#cfe4d5" font-size="15" font-weight="700" font-family="ui-monospace,monospace" text-anchor="start">LIVE CONTRIBUTIONS  ·  STREAKS  ·  LANGUAGE ANALYTICS  ·  TROPHIES</text>
+<text x="66" y="1818" fill="#7fa18a" font-size="13" font-weight="400" font-family="Inter,Arial,sans-serif" text-anchor="start">Live GitHub widgets render below this dashboard.</text>
+<text x="960" y="1820" fill="#4ade80" font-size="13" font-weight="800" font-family="ui-monospace,monospace" text-anchor="end">OPEN TO BUILD  •  COLLABORATE  •  LEARN</text>
+</svg>
