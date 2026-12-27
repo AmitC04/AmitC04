@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1830" viewBox="0 0 1024 1830" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="2500" viewBox="0 0 1024 2500" role="img" aria-labelledby="title desc">
 <title id="title">Amit Chauhan — GitHub Profile</title><desc id="desc">A dark green terminal-inspired GitHub profile dashboard for Amit Chauhan, with featured project slots, experience, technology stack, and GitHub signal.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030907"/><stop offset="1" stop-color="#07140d"/></linearGradient>
@@ -125,4 +125,35 @@
 <text x="66" y="1795" fill="#cfe4d5" font-size="15" font-weight="700" font-family="ui-monospace,monospace" text-anchor="start">LIVE CONTRIBUTIONS  ·  STREAKS  ·  LANGUAGE ANALYTICS  ·  TROPHIES</text>
 <text x="66" y="1818" fill="#7fa18a" font-size="13" font-weight="400" font-family="Inter,Arial,sans-serif" text-anchor="start">Live GitHub widgets render below this dashboard.</text>
 <text x="960" y="1820" fill="#4ade80" font-size="13" font-weight="800" font-family="ui-monospace,monospace" text-anchor="end">OPEN TO BUILD  •  COLLABORATE  •  LEARN</text>
+
+<text x="42" y="1890" fill="#4ade80" font-size="23" font-weight="800" font-family="ui-monospace,monospace">05  /</text>
+<text x="112" y="1890" fill="#f0fdf4" font-size="23" font-weight="800" font-family="ui-monospace,monospace">LANGUAGE ANALYTICS</text>
+<line x1="470" y1="1883" x2="982" y2="1883" stroke="#287a45" stroke-width="2"/>
+<rect x="42" y="1920" width="455" height="155" rx="13" fill="#07140c" stroke="#245b37" stroke-width="1.5"/>
+<rect x="527" y="1920" width="455" height="155" rx="13" fill="#07140c" stroke="#245b37" stroke-width="1.5"/>
+<text x="65" y="1955" fill="#4ade80" font-size="14" font-weight="800" font-family="ui-monospace,monospace">TOP LANGUAGES / REPOSITORY</text>
+<text x="65" y="1990" fill="#d7e6db" font-size="16" font-family="Inter,Arial,sans-serif">Distribution across public repositories</text>
+<text x="65" y="2038" fill="#85a18f" font-size="14" font-family="ui-monospace,monospace">LIVE CHART BELOW ↓</text>
+<text x="550" y="1955" fill="#4ade80" font-size="14" font-weight="800" font-family="ui-monospace,monospace">TOP LANGUAGES / COMMITS</text>
+<text x="550" y="1990" fill="#d7e6db" font-size="16" font-family="Inter,Arial,sans-serif">Language mix by commit activity</text>
+<text x="550" y="2038" fill="#85a18f" font-size="14" font-family="ui-monospace,monospace">LIVE CHART BELOW ↓</text>
+<text x="42" y="2130" fill="#4ade80" font-size="23" font-weight="800" font-family="ui-monospace,monospace">06  /</text>
+<text x="112" y="2130" fill="#f0fdf4" font-size="23" font-weight="800" font-family="ui-monospace,monospace">TROPHY CABINET</text>
+<line x1="390" y1="2123" x2="982" y2="2123" stroke="#287a45" stroke-width="2"/>
+<rect x="42" y="2160" width="940" height="168" rx="13" fill="#07140c" stroke="#245b37" stroke-width="1.5"/>
+<g font-family="Inter,Arial,sans-serif" font-weight="700" text-anchor="middle">
+  <g transform="translate(110 2190)"><path d="M-25 0h50v34q0 19-25 19t-25-19z M-25 8h-15v10q0 17 19 17 M25 8h15v10q0 17-19 17 M-11 58h22 M0 53v10" fill="none" stroke="#facc15" stroke-width="4" stroke-linejoin="round"/><text x="0" y="102" fill="#e5f3e9" font-size="14">STARGAZER</text></g>
+  <g transform="translate(265 2190)"><path d="M-25 0h50v34q0 19-25 19t-25-19z M-25 8h-15v10q0 17 19 17 M25 8h15v10q0 17-19 17 M-11 58h22 M0 53v10" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linejoin="round"/><text x="0" y="102" fill="#e5f3e9" font-size="14">COMMITTER</text></g>
+  <g transform="translate(420 2190)"><path d="M-25 0h50v34q0 19-25 19t-25-19z M-25 8h-15v10q0 17 19 17 M25 8h15v10q0 17-19 17 M-11 58h22 M0 53v10" fill="none" stroke="#f472b6" stroke-width="4" stroke-linejoin="round"/><text x="0" y="102" fill="#e5f3e9" font-size="14">PULL REQUEST</text></g>
+  <g transform="translate(575 2190)"><path d="M-25 0h50v34q0 19-25 19t-25-19z M-25 8h-15v10q0 17 19 17 M25 8h15v10q0 17-19 17 M-11 58h22 M0 53v10" fill="none" stroke="#4ade80" stroke-width="4" stroke-linejoin="round"/><text x="0" y="102" fill="#e5f3e9" font-size="14">REPO BUILDER</text></g>
+  <g transform="translate(730 2190)"><path d="M-25 0h50v34q0 19-25 19t-25-19z M-25 8h-15v10q0 17 19 17 M25 8h15v10q0 17-19 17 M-11 58h22 M0 53v10" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linejoin="round"/><text x="0" y="102" fill="#e5f3e9" font-size="14">ISSUE SOLVER</text></g>
+  <g transform="translate(885 2190)"><path d="M-25 0h50v34q0 19-25 19t-25-19z M-25 8h-15v10q0 17 19 17 M25 8h15v10q0 17-19 17 M-11 58h22 M0 53v10" fill="none" stroke="#a78bfa" stroke-width="4" stroke-linejoin="round"/><text x="0" y="102" fill="#e5f3e9" font-size="14">COMMUNITY</text></g>
+</g>
+<text x="42" y="2390" fill="#4ade80" font-size="23" font-weight="800" font-family="ui-monospace,monospace">07  /</text>
+<text x="112" y="2390" fill="#f0fdf4" font-size="23" font-weight="800" font-family="ui-monospace,monospace">CONNECT</text>
+<line x1="260" y1="2383" x2="982" y2="2383" stroke="#287a45" stroke-width="2"/>
+<rect x="42" y="2420" width="940" height="54" rx="12" fill="#07140c" stroke="#245b37" stroke-width="1.5"/>
+<text x="66" y="2453" fill="#d7e6db" font-size="15" font-weight="700" font-family="ui-monospace,monospace">GITHUB   ·   LINKEDIN   ·   PORTFOLIO   ·   EMAIL</text>
+<text x="960" y="2453" text-anchor="end" fill="#4ade80" font-size="14" font-weight="800" font-family="ui-monospace,monospace">BUILD • COLLABORATE • LEARN</text>
+
 </svg>
