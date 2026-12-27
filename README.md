@@ -1,105 +1,159 @@
-<h1 align="center">Hi 👋, I'm Amit Chauhan</h1>
+<!--
+  Amit Chauhan | GitHub Profile README
+  Dark terminal-inspired visual language with green / teal accents.
+  Featured project cards are intentionally reserved for projects selected by Amit.
+-->
 
-<h3 align="center">
-🚀 Data Engineer | AI/ML Researcher | Full Stack Enthusiast
-</h3>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AmitC04/AmitC04/main/assets/profile-hero.svg" width="100%" alt="Amit Chauhan — AI/ML, Software Engineering, ECE"/>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=AmitC04&label=PROFILE%20VIEWS&color=22c55e&style=flat-square" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/AmitC04?label=FOLLOWERS&style=flat-square&color=22c55e" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/AmitC04?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=22c55e" alt="GitHub stars"/>
+</div>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AmitC04&label=Profile%20views&color=blue&style=flat" />
+  <b>Building intelligent systems, useful products, and things that ship.</b>
 </p>
 
 <p align="center">
-<a href="https://github.com/AmitC04?tab=followers">
-  <img src="https://img.shields.io/github/followers/AmitC04.svg?style=social&label=Follow" />
-</a>  <a href="https://github.com/AmitC04">
-    <img src="https://img.shields.io/github/stars/AmitC04?affiliations=OWNER%2CCOLLABORATOR&style=social" />
-  </a>
+  <a href="https://amit-os.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-OPEN-0b160f?style=for-the-badge&logo=vercel&logoColor=4ade80" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/amitchauhan-"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0b160f?style=for-the-badge&logo=linkedin&logoColor=4ade80" alt="LinkedIn"/></a>
+  <a href="mailto:amitc220404@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-0b160f?style=for-the-badge&logo=gmail&logoColor=4ade80" alt="Email"/></a>
 </p>
 
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+---
 
-Passionate about data engineering, machine learning, and full-stack development, with hands-on experience in building real-world AI and analytics systems. I specialize in designing data pipelines, developing ML models, and creating scalable applications using modern tools and cloud platforms.
+## 01 / Featured Projects
 
-I have worked on data-driven projects involving analytics dashboards, ML pipelines, and cloud-based deployments, focusing on transforming raw data into actionable insights and intelligent solutions.
-
-🌍 I'm based in India  
-✉️ Reach me at: amitc220404@gmail.com  
-🧠 I'm currently exploring Full Stack Development, Data Visualization, and scalable ML deployment
-
-
-<!-- // #SOCIALS   -->
-
-<h3 align="left">Connect with me:</h3>
-
-<p align="left">
-  <a href="https://linkedin.com/in/amit-chauhan-3a01b1207" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30"/>
-  </a>
-  <a href="https://kaggle.com/amitc2004" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" height="30"/>
-  </a>
-  <a href="https://www.codechef.com/users/ac747601" target="_blank">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" height="30"/>
-  </a>
-  <a href="https://codeforces.com/profile/ac22042004" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" height="30"/>
-  </a>
-  <a href="https://www.leetcode.com/ac747601" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30"/>
-  </a>
-  <a href="https://auth.geeksforgeeks.org/user/ac747x0ai" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" height="30"/>
-  </a>
+<p align="center">
+  <i>Selected builds across AI, product engineering, and telecom automation.</i>
 </p>
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 · PROJECT SPOTLIGHT</h3>
+      <p><b>Featured repository slot</b></p>
+      <p><sub>Project selection pending</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 · PROJECT SPOTLIGHT</h3>
+      <p><b>Featured repository slot</b></p>
+      <p><sub>Project selection pending</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 · PROJECT SPOTLIGHT</h3>
+      <p><b>Featured repository slot</b></p>
+      <p><sub>Project selection pending</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · PROJECT SPOTLIGHT</h3>
+      <p><b>Featured repository slot</b></p>
+      <p><sub>Project selection pending</sub></p>
+    </td>
+  </tr>
+</table>
 
+---
 
+## 02 / Experience & Research
 
-<h3 align="left">Languages and Tools:</h3>
+| Organization | Role | Work mode |
+|:--|:--|:--:|
+| **C-DOT** | SDE Intern | To confirm |
+| **BITS Pilani** | Research Intern | Remote |
+| **Genospark** | Next.js Intern | To confirm |
+| **IIIT Allahabad** | Deep Learning Research Intern | To confirm |
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="40"/>
+---
+
+## 03 / Tech Stack
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>LANGUAGES</h3>
+      <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,mysql&theme=dark" alt="Python, C++, JavaScript, TypeScript, MySQL"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>AI / ML</h3>
+      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" alt="PyTorch, TensorFlow, OpenCV"/>
+      <p>Transformers · Deep Learning · Generative AI</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>WEB & BACKEND</h3>
+      <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,prisma&theme=dark" alt="Next.js, React, Node.js, Express, Prisma"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>DATA & INFRA</h3>
+      <img src="https://skillicons.dev/icons?i=docker,mysql,git,linux&theme=dark" alt="Docker, MySQL, Git, Linux"/>
+      <p>FAISS · Vector Search · Data Pipelines</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>ECE / NETWORKS</h3>
+      DSP · Verilog · IPsec/IKEv2 · Telecom Systems · Network Automation
+    </td>
+  </tr>
+</table>
+
+---
+
+## 04 / GitHub Signal
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/22c55e/AmitC04" width="100%" alt="GitHub contribution heatmap"/>
 </p>
 
-
-
-
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=AmitC04&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://github-profile-trophy.vercel.app?username=AmitC04&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AmitC04&show_icons=true&hide_border=true&bg_color=07110b&title_color=4ade80&icon_color=22c55e&text_color=cbd5e1" alt="GitHub statistics"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmitC04&layout=compact&hide_border=true&bg_color=07110b&title_color=4ade80&text_color=cbd5e1" alt="Top languages"/>
 </div>
 
-
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AmitC04&theme=github_dark" />
+  <img width="80%" src="https://streak-stats.demolab.com?user=AmitC04&theme=dark&hide_border=true&background=07110b&ring=4ade80&fire=22c55e&currStreakLabel=4ade80" alt="GitHub current and longest streak"/>
 </div>
 
-
-
-
-
-<!-- // #TOP LANGUAGE TABLE  -->
-
-
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AmitC04&theme=dracula" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AmitC04&theme=dracula" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AmitC04&bg_color=07110b&color=4ade80&line=22c55e&point=86efac&area=true&hide_border=true" alt="Contribution activity graph"/>
 </div>
 
+---
 
+## 05 / Language Analytics
 
-<!-- <a href="https://github.com/AmitC04" align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmitC04&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20Languages" 
-       alt="Top Languages" />
-</a> -->
+<div align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AmitC04&theme=github_dark" alt="Top languages by repository"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AmitC04&theme=github_dark" alt="Top languages by commit"/>
+</div>
 
+---
+
+## 06 / Trophy Cabinet
+
+<div align="center">
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=AmitC04&theme=matrix&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub achievement trophies"/>
+</div>
+
+---
+
+## 07 / Connect
+
+<p align="center">
+  <a href="https://github.com/AmitC04">GitHub</a> ·
+  <a href="https://linkedin.com/in/amitchauhan-">LinkedIn</a> ·
+  <a href="https://amit-os.vercel.app/">Portfolio</a> ·
+  <a href="mailto:amitc220404@gmail.com">Email</a> ·
+  <a href="https://kaggle.com/amitc2004">Kaggle</a> ·
+  <a href="https://leetcode.com/ac747601">LeetCode</a>
+</p>
+
+<p align="center">
+  <b>OPEN TO BUILD · COLLABORATE · LEARN</b>
+</p>
