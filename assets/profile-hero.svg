@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Amit Chauhan — AI/ML, Software Engineering, ECE</title>
+<desc id="desc">A dark terminal-inspired banner with neon green and teal accents.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07110b"/><stop offset="1" stop-color="#030806"/></linearGradient>
+  <linearGradient id="green" x1="0" x2="1"><stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#17452a" stroke-width="1" opacity=".5"/></pattern>
+</defs>
+<rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="22" fill="url(#grid)"/>
+<rect x="28" y="28" width="1144" height="284" rx="18" fill="none" stroke="#287a45" stroke-width="2"/>
+<circle cx="942" cy="168" r="136" fill="#16a34a" opacity=".08"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+  <text x="66" y="82" fill="#86a994" font-size="18">~/profile/README.md</text>
+  <text x="66" y="164" fill="url(#green)" font-size="54" font-weight="700">HELLO, WORLD.</text>
+  <text x="66" y="224" fill="#f0fdf4" font-size="47" font-weight="700">I'm Amit Chauhan</text>
+  <text x="68" y="270" fill="#4ade80" font-size="21" font-weight="700">AI/ML  ×  SOFTWARE ENGINEERING  ×  ECE</text>
+  <text x="1126" y="82" text-anchor="end" fill="#4ade80" font-size="15">● GITHUB PROFILE</text>
+  <text x="1126" y="282" text-anchor="end" fill="#91a99a" font-size="16">BUILDING · LEARNING · SHIPPING</text>
+</g>
+<g opacity=".8" fill="none" stroke="#22c55e">
+  <path d="M790 120 C850 64 920 186 990 126 S1090 92 1134 144" stroke-width="2"/>
+  <path d="M790 156 C850 100 920 222 990 162 S1090 128 1134 180" stroke-width="1.4" opacity=".55"/>
+  <path d="M790 192 C850 136 920 258 990 198 S1090 164 1134 216" stroke-width="1" opacity=".35"/>
+</g>
+</svg>
