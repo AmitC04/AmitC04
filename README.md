@@ -209,7 +209,7 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=AmitC04&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
 <p align="center">
-  <img src="./assets/github-trophy.svg" width="100%" alt="Amit Chauhan GitHub Profile Trophies" />
+  <img src="./assets/github-trophy.svg" width="85%" alt="Amit Chauhan GitHub Profile Trophies" />
 </p>
 </div>
 
