@@ -153,40 +153,33 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
       <th align="left">Organization</th>
       <th align="left">Role</th>
       <th align="center">Mode</th>
+      <th align="center">Year</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>
-        <img src="https://www.cdot.in/cdotweb/assets/img/cdot_logo.png" width="28" height="28" alt="C-DOT logo" />
-        <strong>C-DOT</strong>
-      </td>
+      <td><img src="https://raw.githubusercontent.com/AmitC04/AmitC04/main/assets/org-logos/cdot.svg" width="32" height="32" align="middle" alt="C-DOT mark" />&nbsp; <strong>C-DOT</strong></td>
       <td>SDE Intern</td>
       <td align="center">Onsite</td>
+      <td align="center">2026</td>
     </tr>
     <tr>
-      <td>
-        <img src="https://www.bits-pilani.ac.in/wp-content/uploads/bits-pillani-2-1.webp" width="28" height="28" alt="BITS Pilani logo" />
-        <strong>BITS Pilani</strong>
-      </td>
+      <td><img src="https://raw.githubusercontent.com/AmitC04/AmitC04/main/assets/org-logos/bits.svg" width="32" height="32" align="middle" alt="BITS Pilani mark" />&nbsp; <strong>BITS Pilani</strong></td>
       <td>Research Intern</td>
       <td align="center">Hybrid</td>
+      <td align="center">2026</td>
     </tr>
     <tr>
-      <td>
-        <img src="https://genospark.in/favicon.ico" width="28" height="28" alt="GenoSpark logo" />
-        <strong>Genospark</strong>
-      </td>
+      <td><img src="https://raw.githubusercontent.com/AmitC04/AmitC04/main/assets/org-logos/genospark.svg" width="32" height="32" align="middle" alt="GenoSpark mark" />&nbsp; <strong>Genospark</strong></td>
       <td>Next.js Intern</td>
       <td align="center">Hybrid</td>
+      <td align="center">2025–2026</td>
     </tr>
     <tr>
-      <td>
-        <img src="https://www.iiita.ac.in/sites/default/files/iiita-logo_0.png" width="28" height="28" alt="IIIT Allahabad logo" />
-        <strong>IIIT Allahabad</strong>
-      </td>
+      <td><img src="https://raw.githubusercontent.com/AmitC04/AmitC04/main/assets/org-logos/iiita.svg" width="32" height="32" align="middle" alt="IIIT Allahabad mark" />&nbsp; <strong>IIIT Allahabad</strong></td>
       <td>Deep Learning Research Intern</td>
       <td align="center">Onsite</td>
+      <td align="center">2024</td>
     </tr>
   </tbody>
 </table>
