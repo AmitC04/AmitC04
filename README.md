@@ -193,7 +193,7 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
     <tr>
       <td align="center">
         <p align="center">
-          <img src="https://it.iiita.ac.in/images/IIIT_logo_transparent.gif" width="44" height="44" alt="IIIT Allahabad official emblem" />
+          <img src="https://iiita.ac.in//sites/default/files/footer-logo-iita.png" height="44" alt="IIIT Allahabad official logo" />
           <br/><strong>IIIT Allahabad</strong>
         </p>
       </td>
