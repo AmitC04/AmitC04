@@ -28,7 +28,7 @@ jobs:
         if: ${{ env.PROFILE_STATS_TOKEN != '' }}
         uses: soulteary/github-profile-trophy-action@v1.3.0
         with:
-          options: "username=AmitC04&theme=matrix&column=4&row=2&margin-w=10&margin-h=10&no-bg=true&no-frame=true"
+          options: "username=AmitC04&theme=matrix&column=6&row=2&margin-w=10&margin-h=10&no-bg=true&no-frame=true"
           path: assets/github-trophy.svg
           token: ${{ env.PROFILE_STATS_TOKEN }}
 
