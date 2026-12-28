@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="GenoSpark mark">
+<rect width="48" height="48" rx="10" fill="#17132d"/>
+<path d="M24 8l14 8v16l-14 8-14-8V16z" fill="none" stroke="#a78bfa" stroke-width="2.3"/>
+<path d="M31.5 19a10 10 0 1 0 1.2 10H24v-5h14v3c0 8-6 13-14 13-9 0-15-6-15-15S15 10 24 10c5 0 9 2 12 6z" fill="#4ade80"/>
+<circle cx="36" cy="11" r="3" fill="#22d3ee"/>
+</svg>
