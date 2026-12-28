@@ -147,37 +147,57 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
 
 <h3 align="left">💼 Experience</h3>
 
-<table>
+<table align="center">
   <thead>
     <tr>
-      <th align="left">Organization</th>
-      <th align="left">Role</th>
+      <th align="center">Organization</th>
+      <th align="center">Role</th>
       <th align="center">Mode</th>
       <th align="center">Year</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><img src="https://raw.githubusercontent.com/AmitC04/AmitC04/main/assets/org-logos/cdot.svg" width="32" height="32" align="middle" alt="C-DOT mark" />&nbsp; <strong>C-DOT</strong></td>
-      <td>SDE Intern</td>
+      <td align="center">
+        <p align="center">
+          <img src="https://www.cdot.in/cdotweb/assets/img/cdot_logo_title.png" height="36" alt="Official C-DOT logo" />
+          <br/><strong>C-DOT</strong>
+        </p>
+      </td>
+      <td align="center">SDE Intern</td>
       <td align="center">Onsite</td>
       <td align="center">2026</td>
     </tr>
     <tr>
-      <td><img src="https://raw.githubusercontent.com/AmitC04/AmitC04/main/assets/org-logos/bits.svg" width="32" height="32" align="middle" alt="BITS Pilani mark" />&nbsp; <strong>BITS Pilani</strong></td>
-      <td>Research Intern</td>
+      <td align="center">
+        <p align="center">
+          <img src="https://www.bits-pilani.ac.in/wp-content/uploads/bits-pillani-white-2.webp" height="36" alt="Official BITS Pilani logo" />
+          <br/><strong>BITS Pilani</strong>
+        </p>
+      </td>
+      <td align="center">Research Intern</td>
       <td align="center">Hybrid</td>
       <td align="center">2026</td>
     </tr>
     <tr>
-      <td><img src="https://raw.githubusercontent.com/AmitC04/AmitC04/main/assets/org-logos/genospark.svg" width="32" height="32" align="middle" alt="GenoSpark mark" />&nbsp; <strong>Genospark</strong></td>
-      <td>Next.js Intern</td>
+      <td align="center">
+        <p align="center">
+          <img src="https://genospark.in/favicon.ico" height="36" alt="Official GenoSpark icon" />
+          <br/><strong>Genospark</strong>
+        </p>
+      </td>
+      <td align="center">Next.js Intern</td>
       <td align="center">Hybrid</td>
       <td align="center">2025–2026</td>
     </tr>
     <tr>
-      <td><img src="https://raw.githubusercontent.com/AmitC04/AmitC04/main/assets/org-logos/iiita.svg" width="32" height="32" align="middle" alt="IIIT Allahabad mark" />&nbsp; <strong>IIIT Allahabad</strong></td>
-      <td>Deep Learning Research Intern</td>
+      <td align="center">
+        <p align="center">
+          <img src="https://iiita.ac.in/sites/default/files/iiita-logo_0.png" height="36" alt="Official IIIT Allahabad logo" />
+          <br/><strong>IIIT Allahabad</strong>
+        </p>
+      </td>
+      <td align="center">Deep Learning Research Intern</td>
       <td align="center">Onsite</td>
       <td align="center">2024</td>
     </tr>
