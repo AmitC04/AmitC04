@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="IIIT Allahabad mark">
+<rect width="48" height="48" rx="10" fill="#171b3b"/>
+<path d="M24 6l16 9v18l-16 9-16-9V15z" fill="none" stroke="#a5b4fc" stroke-width="2"/>
+<path d="M14 17h5v15h-5zm8 0h5v15h-5zm8 0h5v15h-5z" fill="#c7d2fe"/>
+<path d="M14 12h20" stroke="#818cf8" stroke-width="2"/>
+</svg>
