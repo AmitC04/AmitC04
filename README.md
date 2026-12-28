@@ -145,7 +145,7 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
   </tr>
 </table>
 
-<h3 align="left">💼 Experience</h3>
+<h3 align="center">💼 Experience</h3>
 
 <table align="center">
   <thead>
