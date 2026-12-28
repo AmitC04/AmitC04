@@ -17,27 +17,29 @@ permissions:
 jobs:
   update-trophy:
     runs-on: ubuntu-latest
+    env:
+      PROFILE_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
 
     steps:
       - name: Checkout profile repository
         uses: actions/checkout@v4
 
       - name: Generate Matrix trophy SVG
-        if: ${{ secrets.PROFILE_STATS_TOKEN != '' }}
+        if: ${{ env.PROFILE_STATS_TOKEN != '' }}
         uses: soulteary/github-profile-trophy-action@v1.3.0
         with:
           options: "username=AmitC04&theme=matrix&column=4&row=2&margin-w=10&margin-h=10&no-bg=true&no-frame=true"
           path: assets/github-trophy.svg
-          token: ${{ secrets.PROFILE_STATS_TOKEN }}
+          token: ${{ env.PROFILE_STATS_TOKEN }}
 
       - name: Explain required setup
-        if: ${{ secrets.PROFILE_STATS_TOKEN == '' }}
+        if: ${{ env.PROFILE_STATS_TOKEN == '' }}
         run: |
           echo "PROFILE_STATS_TOKEN is not configured."
           echo "Add a classic PAT with public_repo and read:user scopes as a repository Actions secret."
 
       - name: Commit updated trophy SVG
-        if: ${{ secrets.PROFILE_STATS_TOKEN != '' }}
+        if: ${{ env.PROFILE_STATS_TOKEN != '' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
