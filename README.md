@@ -56,11 +56,14 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
       <p><img src="https://img.shields.io/badge/AI--Based%20Traffic%20Management-101810?style=for-the-badge&labelColor=484848&color=101810" alt="AI-Based Traffic Management" /> &nbsp; <a href="https://github.com/AmitC04/AI-based-Urban-Traffic-Management-System-using-Reinforcement-Learning-and-Computer-Vision"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open AI-Based Traffic Management repository" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <p><strong>💻 FULL STACK PROJECTS</strong></p>
-      <p><img src="https://img.shields.io/badge/OpportunityOS-101810?style=for-the-badge&labelColor=484848&color=101810" alt="OpportunityOS" /> &nbsp; <a href="https://github.com/AmitC04/opportunityos"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open OpportunityOS repository" /></a></p>
-      <p><img src="https://img.shields.io/badge/GenoSpark%20Learning%20Platform-101810?style=for-the-badge&labelColor=484848&color=101810" alt="GenoSpark Learning Platform" /> &nbsp; <a href="https://github.com/AmitC04/GENOSPARK_USER-ACTIVITY_MVC_VERSION"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open GenoSpark Learning Platform repository" /></a></p>
-      <p><img src="https://img.shields.io/badge/User%20Analytics%20Dashboard-101810?style=for-the-badge&labelColor=484848&color=101810" alt="User Analytics Dashboard" /> &nbsp; <a href="https://github.com/AmitC04/GENOSPARK-USER-ANALYTICS-DASBOARD_MVC-VERSION"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open User Analytics Dashboard repository" /></a></p>
-      <p><img src="https://img.shields.io/badge/AI%20CSV%20Importer-101810?style=for-the-badge&labelColor=484848&color=101810" alt="AI CSV Importer" /> &nbsp; <a href="https://github.com/AmitC04/AI-Powered-CSV-Extraction---GrowEasy"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open AI CSV Importer repository" /></a></p>
+      <p><strong>💻 FULL STACK PROJECT</strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/OpportunityOS-101810?style=for-the-badge&labelColor=484848&color=101810" alt="OpportunityOS" />
+        &nbsp;
+        <a href="https://github.com/AmitC04/opportunityos">
+          <img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open OpportunityOS repository" />
+        </a>
+      </p>
     </td>
   </tr>
   <tr>
