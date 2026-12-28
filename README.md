@@ -96,7 +96,11 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=AmitC04&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  [![trophy](https://github-profile-trophy.vercel.app/?username=AmitC04)](https://github.com/ryo-ma/github-profile-trophy)
+  <p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=AmitC04" alt="GitHub Profile Trophy" />
+  </a>
+</p>
 </div>
 
 
