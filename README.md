@@ -1,48 +1,51 @@
-<div align="center">
+<h1 align="center">Hi 👋, I'm Amit Chauhan</h1>
 
-<h1>Hi 👋, I'm Amit Chauhan</h1>
-
-<h3>
-  Software Engineer | AI/ML Enthusiast | ECE Engineer
+<h3 align="center">
+🚀 Software Engineer | AI/ML Researcher | Full Stack Developer
 </h3>
 
-<p>
-  Building intelligent systems, AI-powered products, and scalable software solutions.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AmitC04&label=Profile%20views&color=blue&style=flat" alt="Profile views" />
 </p>
 
-<p>
+<p align="center">
+  <a href="https://github.com/AmitC04?tab=followers">
+    <img src="https://img.shields.io/github/followers/AmitC04.svg?style=social&label=Follow" alt="Follow Amit on GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/AmitC04">
+    <img src="https://img.shields.io/github/stars/AmitC04?affiliations=OWNER%2CCOLLABORATOR&style=social" alt="GitHub stars" />
+  </a>
+</p>
+
+<img align="right"
+     alt="Amit Chauhan's AI, software and telecom workstation"
+     width="400"
+     src="https://raw.githubusercontent.com/AmitC04/AmitC04/main/assets/amit-workstation.svg" />
+
+Passionate about building intelligent systems, AI-powered applications, and scalable software. My work spans machine learning, deep learning research, full-stack development, data-driven products, and telecom systems.
+
+I enjoy turning ideas into practical products — from AI and RAG-based solutions to full-stack applications and engineering automation.
+
+🌍 I'm based in India  
+✉️ Reach me at: **amitc220404@gmail.com**  
+🧠 Currently exploring LLMs, RAG systems, Generative AI, AI agents, and scalable model deployment.
+
+<p align="left">
   <a href="https://amit-os.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0b160f?style=for-the-badge&logo=vercel&logoColor=4ade80" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20WEBSITE-0b160f?style=for-the-badge&logo=vercel&logoColor=4ade80&labelColor=484848" alt="Portfolio — Visit website" />
   </a>
-  <a href="https://linkedin.com/in/amitchauhan-">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0b160f?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+  &nbsp;
+  <a href="https://linkedin.com/in/amit-chauhan-3a01b1207">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0b160f?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=484848" alt="LinkedIn — Connect" />
   </a>
+  &nbsp;
   <a href="mailto:amitc220404@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-0b160f?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT%20ME-0b160f?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=484848" alt="Email — Contact me" />
   </a>
 </p>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=AmitC04&label=PROFILE%20VIEWS&color=22c55e&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/AmitC04?label=FOLLOWERS&style=flat-square&color=22c55e" />
-  <img src="https://img.shields.io/github/stars/AmitC04?affiliations=OWNER%2CCOLLABORATOR&label=STARS&style=flat-square&color=22c55e" />
-</p>
 
-</div>
-
----
-
-### About Me
-
-- 🎓 Final-year B.Tech student in Electronics and Communication Engineering at SRMIST.
-- 🤖 Interested in Artificial Intelligence, Machine Learning, Deep Learning and Generative AI.
-- 💻 Building full-stack applications, intelligent automation systems and data-driven solutions.
-- 🔬 Experienced in deep learning research, software engineering and telecom automation.
-- 🌱 Currently exploring LLMs, RAG systems, AI agents and scalable model deployment.
-- 📍 Based in India.
-- 📩 **Email:** [amitc220404@gmail.com](mailto:amitc220404@gmail.com)
-
----
 <!-- // #SOCIALS   -->
 
 <h3 align="left">Connect with me:</h3>
