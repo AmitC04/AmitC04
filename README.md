@@ -36,13 +36,13 @@
      width="400"
      src="https://raw.githubusercontent.com/AmitC04/AmitC04/main/assets/amit-workstation.svg" />
 
-Passionate about building intelligent systems, AI-powered applications, and scalable software. My work spans machine learning, deep learning research, full-stack development, data-driven products, and telecom systems.
+Passionate about building intelligent systems and impactful software products across AI/ML, full-stack development, data engineering, and telecom systems.
 
-I enjoy turning ideas into practical products — from AI and RAG-based solutions to full-stack applications and engineering automation.
+My experience includes deep learning research, LLM-powered RAG solutions, full-stack application development, and engineering automation. I enjoy solving real-world problems through technology and continuously exploring emerging innovations.
 
-🌍 I'm based in India  
+🌍 Based in India  
 ✉️ Reach me at: **amitc220404@gmail.com**  
-🧠 Currently exploring LLMs, RAG systems, Generative AI, AI agents, and scalable model deployment.
+🧠 Currently exploring LLMs, Generative AI, AI agents, and scalable AI deployment.
 
 
 
