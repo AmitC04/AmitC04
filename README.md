@@ -53,53 +53,24 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
   <tr>
     <td width="50%" valign="top">
       <p><strong>🧠 AI / ML PROJECT</strong></p>
-      <p>
-        <img src="https://img.shields.io/badge/AI--Based%20Urban%20Traffic%20Management-101810?style=for-the-badge&labelColor=484848&color=101810" alt="AI-Based Urban Traffic Management" />
-        &nbsp;
-        <a href="https://github.com/AmitC04/AI-based-Urban-Traffic-Management-System-using-Reinforcement-Learning-and-Computer-Vision">
-          <img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open AI-Based Urban Traffic Management repository" />
-        </a>
-      </p>
-      <p>Adaptive traffic control using DQN reinforcement learning and YOLOv8 computer vision, with Raspberry Pi IoT integration.</p>
-      <sub>Python · TensorFlow · YOLOv8 · Raspberry Pi</sub>
+      <p><img src="https://img.shields.io/badge/AI--Based%20Traffic%20Management-101810?style=for-the-badge&labelColor=484848&color=101810" alt="AI-Based Traffic Management" /> &nbsp; <a href="https://github.com/AmitC04/AI-based-Urban-Traffic-Management-System-using-Reinforcement-Learning-and-Computer-Vision"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open AI-Based Traffic Management repository" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <p><strong>💻 FULL STACK PROJECT</strong></p>
-      <p>
-        <img src="https://img.shields.io/badge/OpportunityOS-101810?style=for-the-badge&labelColor=484848&color=101810" alt="OpportunityOS" />
-        &nbsp;
-        <a href="https://github.com/AmitC04/opportunityos">
-          <img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open OpportunityOS repository" />
-        </a>
-      </p>
-      <p>A mobile-first PWA for tracking verified jobs, government opportunities, exams, research and open-source programmes.</p>
-      <sub>Next.js · React · TypeScript · Supabase</sub>
+      <p><strong>💻 FULL STACK PROJECTS</strong></p>
+      <p><img src="https://img.shields.io/badge/OpportunityOS-101810?style=for-the-badge&labelColor=484848&color=101810" alt="OpportunityOS" /> &nbsp; <a href="https://github.com/AmitC04/opportunityos"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open OpportunityOS repository" /></a></p>
+      <p><img src="https://img.shields.io/badge/GenoSpark%20Learning%20Platform-101810?style=for-the-badge&labelColor=484848&color=101810" alt="GenoSpark Learning Platform" /> &nbsp; <a href="https://github.com/AmitC04/GENOSPARK_USER-ACTIVITY_MVC_VERSION"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open GenoSpark Learning Platform repository" /></a></p>
+      <p><img src="https://img.shields.io/badge/User%20Analytics%20Dashboard-101810?style=for-the-badge&labelColor=484848&color=101810" alt="User Analytics Dashboard" /> &nbsp; <a href="https://github.com/AmitC04/GENOSPARK-USER-ANALYTICS-DASBOARD_MVC-VERSION"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open User Analytics Dashboard repository" /></a></p>
+      <p><img src="https://img.shields.io/badge/AI%20CSV%20Importer-101810?style=for-the-badge&labelColor=484848&color=101810" alt="AI CSV Importer" /> &nbsp; <a href="https://github.com/AmitC04/AI-Powered-CSV-Extraction---GrowEasy"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open AI CSV Importer repository" /></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>🔬 RESEARCH PROJECT</strong></p>
-      <p>
-        <img src="https://img.shields.io/badge/Scene%20Text%20Spotting%20%26%20Recognition-101810?style=for-the-badge&labelColor=484848&color=101810" alt="Scene Text Spotting & Recognition" />
-        &nbsp;
-        <a href="https://github.com/AmitC04/SCENE-TEXT-SPOTTING-TEXT-RECOGNITION-">
-          <img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open Scene Text Spotting & Recognition repository" />
-        </a>
-      </p>
-      <p>An end-to-end computer vision project for detecting and recognizing text in complex, real-world images.</p>
-      <sub>Deep Learning · Computer Vision · Text Recognition</sub>
+      <p><img src="https://img.shields.io/badge/Scene%20Text%20Spotting-101810?style=for-the-badge&labelColor=484848&color=101810" alt="Scene Text Spotting" /> &nbsp; <a href="https://github.com/AmitC04/SCENE-TEXT-SPOTTING-TEXT-RECOGNITION-"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open Scene Text Spotting repository" /></a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>📡 ENGINEERING PROJECT</strong></p>
-      <p>
-        <img src="https://img.shields.io/badge/Foundation%20Model%20Network%20Translator-101810?style=for-the-badge&labelColor=484848&color=101810" alt="Foundation Model Network Translator" />
-        &nbsp;
-        <a href="https://github.com/AmitC04/Foundation-Model-Applications-for-Communication-Networks">
-          <img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open Foundation Model Network Translator repository" />
-        </a>
-      </p>
-      <p>Intent-aware RAG system for multi-vendor network configuration translation with automated syntax and semantic validation.</p>
-      <sub>Llama 3.3 · BGE-M3 · FAISS · Streamlit</sub>
+      <p><img src="https://img.shields.io/badge/Foundation%20Model%20Network%20Translator-101810?style=for-the-badge&labelColor=484848&color=101810" alt="Foundation Model Network Translator" /> &nbsp; <a href="https://github.com/AmitC04/Foundation-Model-Applications-for-Communication-Networks"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open Foundation Model Network Translator repository" /></a></p>
     </td>
   </tr>
 </table>
