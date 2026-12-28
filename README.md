@@ -1,32 +1,48 @@
-<h1 align="center">Hi 👋, I'm Amit Chauhan</h1>
+<div align="center">
 
-<h3 align="center">
-🚀 Data Engineer | AI/ML Researcher | Full Stack Enthusiast
+<h1>Hi 👋, I'm Amit Chauhan</h1>
+
+<h3>
+  Software Engineer | AI/ML Enthusiast | ECE Engineer
 </h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AmitC04&label=Profile%20views&color=blue&style=flat" />
+<p>
+  Building intelligent systems, AI-powered products, and scalable software solutions.
 </p>
 
-<p align="center">
-<a href="https://github.com/AmitC04?tab=followers">
-  <img src="https://img.shields.io/github/followers/AmitC04.svg?style=social&label=Follow" />
-</a>  <a href="https://github.com/AmitC04">
-    <img src="https://img.shields.io/github/stars/AmitC04?affiliations=OWNER%2CCOLLABORATOR&style=social" />
+<p>
+  <a href="https://amit-os.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0b160f?style=for-the-badge&logo=vercel&logoColor=4ade80" />
+  </a>
+  <a href="https://linkedin.com/in/amitchauhan-">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0b160f?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+  </a>
+  <a href="mailto:amitc220404@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-0b160f?style=for-the-badge&logo=gmail&logoColor=EA4335" />
   </a>
 </p>
 
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+<p>
+  <img src="https://komarev.com/ghpvc/?username=AmitC04&label=PROFILE%20VIEWS&color=22c55e&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/AmitC04?label=FOLLOWERS&style=flat-square&color=22c55e" />
+  <img src="https://img.shields.io/github/stars/AmitC04?affiliations=OWNER%2CCOLLABORATOR&label=STARS&style=flat-square&color=22c55e" />
+</p>
 
-Passionate about data engineering, machine learning, and full-stack development, with hands-on experience in building real-world AI and analytics systems. I specialize in designing data pipelines, developing ML models, and creating scalable applications using modern tools and cloud platforms.
+</div>
 
-I have worked on data-driven projects involving analytics dashboards, ML pipelines, and cloud-based deployments, focusing on transforming raw data into actionable insights and intelligent solutions.
+---
 
-🌍 I'm based in India  
-✉️ Reach me at: amitc220404@gmail.com  
-🧠 I'm currently exploring Full Stack Development, Data Visualization, and scalable ML deployment
+### About Me
 
+- 🎓 Final-year B.Tech student in Electronics and Communication Engineering at SRMIST.
+- 🤖 Interested in Artificial Intelligence, Machine Learning, Deep Learning and Generative AI.
+- 💻 Building full-stack applications, intelligent automation systems and data-driven solutions.
+- 🔬 Experienced in deep learning research, software engineering and telecom automation.
+- 🌱 Currently exploring LLMs, RAG systems, AI agents and scalable model deployment.
+- 📍 Based in India.
+- 📩 **Email:** [amitc220404@gmail.com](mailto:amitc220404@gmail.com)
 
+---
 <!-- // #SOCIALS   -->
 
 <h3 align="left">Connect with me:</h3>
