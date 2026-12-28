@@ -77,8 +77,6 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
 
 <h3 align="left">Languages and Tools:</h3>
 
-<h4 align="left">⚡ Languages &amp; AI/ML</h4>
-
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" hspace="6" alt="Python" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" height="40" hspace="6" alt="C++" />
@@ -91,8 +89,6 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="40" height="40" hspace="6" alt="TensorFlow" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="40" height="40" hspace="6" alt="OpenCV" />
 </p>
-
-<h4 align="left">🛠️ Development &amp; Tools</h4>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" hspace="6" alt="React" />
