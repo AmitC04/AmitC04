@@ -52,38 +52,54 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🧠 AI / ML PROJECT</h4>
-      <strong>AI-Based Urban Traffic Management</strong>
+      <p><strong>🧠 AI / ML PROJECT</strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/AI--Based%20Urban%20Traffic%20Management-101810?style=for-the-badge&labelColor=484848&color=101810" alt="AI-Based Urban Traffic Management" />
+        &nbsp;
+        <a href="https://github.com/AmitC04/AI-based-Urban-Traffic-Management-System-using-Reinforcement-Learning-and-Computer-Vision">
+          <img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open AI-Based Urban Traffic Management repository" />
+        </a>
+      </p>
       <p>Adaptive traffic control using DQN reinforcement learning and YOLOv8 computer vision, with Raspberry Pi IoT integration.</p>
       <sub>Python · TensorFlow · YOLOv8 · Raspberry Pi</sub>
-      <br/><br/>
-      <a href="https://github.com/AmitC04/AI-based-Urban-Traffic-Management-System-using-Reinforcement-Learning-and-Computer-Vision">Repository ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h4>💻 FULL STACK PROJECT</h4>
-      <strong>OpportunityOS</strong>
+      <p><strong>💻 FULL STACK PROJECT</strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/OpportunityOS-101810?style=for-the-badge&labelColor=484848&color=101810" alt="OpportunityOS" />
+        &nbsp;
+        <a href="https://github.com/AmitC04/opportunityos">
+          <img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open OpportunityOS repository" />
+        </a>
+      </p>
       <p>A mobile-first PWA for tracking verified jobs, government opportunities, exams, research and open-source programmes.</p>
       <sub>Next.js · React · TypeScript · Supabase</sub>
-      <br/><br/>
-      <a href="https://github.com/AmitC04/opportunityos">Repository ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🔬 RESEARCH PROJECT</h4>
-      <strong>Scene Text Spotting &amp; Recognition</strong>
+      <p><strong>🔬 RESEARCH PROJECT</strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/Scene%20Text%20Spotting%20%26%20Recognition-101810?style=for-the-badge&labelColor=484848&color=101810" alt="Scene Text Spotting & Recognition" />
+        &nbsp;
+        <a href="https://github.com/AmitC04/SCENE-TEXT-SPOTTING-TEXT-RECOGNITION-">
+          <img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open Scene Text Spotting & Recognition repository" />
+        </a>
+      </p>
       <p>An end-to-end computer vision project for detecting and recognizing text in complex, real-world images.</p>
       <sub>Deep Learning · Computer Vision · Text Recognition</sub>
-      <br/><br/>
-      <a href="https://github.com/AmitC04/SCENE-TEXT-SPOTTING-TEXT-RECOGNITION-">Repository ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h4>📡 ENGINEERING PROJECT</h4>
-      <strong>Foundation Model Network Translator</strong>
+      <p><strong>📡 ENGINEERING PROJECT</strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/Foundation%20Model%20Network%20Translator-101810?style=for-the-badge&labelColor=484848&color=101810" alt="Foundation Model Network Translator" />
+        &nbsp;
+        <a href="https://github.com/AmitC04/Foundation-Model-Applications-for-Communication-Networks">
+          <img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open Foundation Model Network Translator repository" />
+        </a>
+      </p>
       <p>Intent-aware RAG system for multi-vendor network configuration translation with automated syntax and semantic validation.</p>
       <sub>Llama 3.3 · BGE-M3 · FAISS · Streamlit</sub>
-      <br/><br/>
-      <a href="https://github.com/AmitC04/Foundation-Model-Applications-for-Communication-Networks">Repository ↗</a>
     </td>
   </tr>
 </table>
