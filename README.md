@@ -17,6 +17,19 @@
     <img src="https://img.shields.io/github/stars/AmitC04?affiliations=OWNER%2CCOLLABORATOR&style=social" alt="GitHub stars" />
   </a>
 </p>
+<p align="center">
+  <a href="https://amit-os.vercel.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20WEBSITE-0b160f?style=for-the-badge&logo=vercel&logoColor=4ade80&labelColor=484848" alt="Portfolio — Visit website" />
+  </a>
+  &nbsp;
+  <a href="https://linkedin.com/in/amit-chauhan-3a01b1207">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0b160f?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=484848" alt="LinkedIn — Connect" />
+  </a>
+  &nbsp;
+  <a href="mailto:amitc220404@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT%20ME-0b160f?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=484848" alt="Email — Contact me" />
+  </a>
+</p>
 
 <img align="right"
      alt="Amit Chauhan's AI, software and telecom workstation"
@@ -31,19 +44,7 @@ I enjoy turning ideas into practical products — from AI and RAG-based solution
 ✉️ Reach me at: **amitc220404@gmail.com**  
 🧠 Currently exploring LLMs, RAG systems, Generative AI, AI agents, and scalable model deployment.
 
-<p align="center">
-  <a href="https://amit-os.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20WEBSITE-0b160f?style=for-the-badge&logo=vercel&logoColor=4ade80&labelColor=484848" alt="Portfolio — Visit website" />
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/amit-chauhan-3a01b1207">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0b160f?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=484848" alt="LinkedIn — Connect" />
-  </a>
-  &nbsp;
-  <a href="mailto:amitc220404@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-CONTACT%20ME-0b160f?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=484848" alt="Email — Contact me" />
-  </a>
-</p>
+
 
 
 <!-- // #SOCIALS   -->
