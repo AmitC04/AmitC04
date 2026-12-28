@@ -47,6 +47,95 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
 
 
 
+<h3 align="left">🚀 Featured Projects</h3>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧠 AI / ML PROJECT</h4>
+      <strong>AI-Based Urban Traffic Management</strong>
+      <p>Adaptive traffic control using DQN reinforcement learning and YOLOv8 computer vision, with Raspberry Pi IoT integration.</p>
+      <sub>Python · TensorFlow · YOLOv8 · Raspberry Pi</sub>
+      <br/><br/>
+      <a href="https://github.com/AmitC04/AI-based-Urban-Traffic-Management-System-using-Reinforcement-Learning-and-Computer-Vision">Repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>💻 FULL STACK PROJECT</h4>
+      <strong>OpportunityOS</strong>
+      <p>A mobile-first PWA for tracking verified jobs, government opportunities, exams, research and open-source programmes.</p>
+      <sub>Next.js · React · TypeScript · Supabase</sub>
+      <br/><br/>
+      <a href="https://github.com/AmitC04/opportunityos">Repository ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔬 RESEARCH PROJECT</h4>
+      <strong>Scene Text Spotting &amp; Recognition</strong>
+      <p>An end-to-end computer vision project for detecting and recognizing text in complex, real-world images.</p>
+      <sub>Deep Learning · Computer Vision · Text Recognition</sub>
+      <br/><br/>
+      <a href="https://github.com/AmitC04/SCENE-TEXT-SPOTTING-TEXT-RECOGNITION-">Repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📡 ENGINEERING PROJECT</h4>
+      <strong>Foundation Model Network Translator</strong>
+      <p>Intent-aware RAG system for multi-vendor network configuration translation with automated syntax and semantic validation.</p>
+      <sub>Llama 3.3 · BGE-M3 · FAISS · Streamlit</sub>
+      <br/><br/>
+      <a href="https://github.com/AmitC04/Foundation-Model-Applications-for-Communication-Networks">Repository ↗</a>
+    </td>
+  </tr>
+</table>
+
+<h3 align="left">💼 Experience</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Organization</th>
+      <th align="left">Role</th>
+      <th align="center">Mode</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <img src="https://www.cdot.in/cdotweb/assets/img/cdot_logo.png" width="28" height="28" alt="C-DOT logo" />
+        <strong>C-DOT</strong>
+      </td>
+      <td>SDE Intern</td>
+      <td align="center">Onsite</td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://www.bits-pilani.ac.in/wp-content/uploads/bits-pillani-2-1.webp" width="28" height="28" alt="BITS Pilani logo" />
+        <strong>BITS Pilani</strong>
+      </td>
+      <td>Research Intern</td>
+      <td align="center">Hybrid</td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://genospark.in/favicon.ico" width="28" height="28" alt="GenoSpark logo" />
+        <strong>Genospark</strong>
+      </td>
+      <td>Next.js Intern</td>
+      <td align="center">Hybrid</td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://www.iiita.ac.in/sites/default/files/iiita-logo_0.png" width="28" height="28" alt="IIIT Allahabad logo" />
+        <strong>IIIT Allahabad</strong>
+      </td>
+      <td>Deep Learning Research Intern</td>
+      <td align="center">Onsite</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
 <!-- // #SOCIALS   -->
 
 <h3 align="left">Connect with me:</h3>
