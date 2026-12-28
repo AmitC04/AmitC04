@@ -70,7 +70,14 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
   <tr>
     <td width="50%" valign="top">
       <p><strong>🔬 RESEARCH PROJECT</strong></p>
-      <p><img src="https://img.shields.io/badge/Scene%20Text%20Spotting-101810?style=for-the-badge&labelColor=484848&color=101810" alt="Scene Text Spotting" /> &nbsp; <a href="https://github.com/AmitC04/SCENE-TEXT-SPOTTING-TEXT-RECOGNITION-"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open Scene Text Spotting repository" /></a></p>
+      <p>
+        <img src="https://img.shields.io/badge/Scene%20Text%20Spotting-101810?style=for-the-badge&labelColor=484848&color=101810" alt="Scene Text Spotting" />
+      </p>
+      <p>
+        <a href="https://github.com/AmitC04/SCENE-TEXT-SPOTTING-TEXT-RECOGNITION-">
+          <img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open Scene Text Spotting repository" />
+        </a>
+      </p>
     </td>
     <td width="50%" valign="top">
       <p><strong>📡 ENGINEERING PROJECT</strong></p>
