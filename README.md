@@ -58,11 +58,11 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
     <td width="50%" valign="top">
       <p><strong>💻 FULL STACK PROJECT</strong></p>
       <p>
-        <img src="https://img.shields.io/badge/OpportunityOS-101810?style=for-the-badge&labelColor=484848&color=101810" alt="OpportunityOS" />
+        <img src="https://img.shields.io/badge/GrowEasy%20AI%20CSV%20Importer-101810?style=for-the-badge&labelColor=484848&color=101810" alt="GrowEasy AI CSV Importer" />
       </p>
       <p>
-        <a href="https://github.com/AmitC04/opportunityos">
-          <img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open OpportunityOS repository" />
+        <a href="https://github.com/AmitC04/AI-Powered-CSV-Extraction---GrowEasy">
+          <img src="https://img.shields.io/badge/REPOSITORY-OPEN%20↗-101810?style=for-the-badge&logo=github&logoColor=4ade80&labelColor=484848" alt="Open GrowEasy AI CSV Importer repository" />
         </a>
       </p>
     </td>
