@@ -31,7 +31,7 @@ I enjoy turning ideas into practical products — from AI and RAG-based solution
 ✉️ Reach me at: **amitc220404@gmail.com**  
 🧠 Currently exploring LLMs, RAG systems, Generative AI, AI agents, and scalable model deployment.
 
-<p align="left">
+<p align="center">
   <a href="https://amit-os.vercel.app/">
     <img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20WEBSITE-0b160f?style=for-the-badge&logo=vercel&logoColor=4ade80&labelColor=484848" alt="Portfolio — Visit website" />
   </a>
