@@ -160,7 +160,7 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
     <tr>
       <td align="center">
         <p align="center">
-          <img src="https://www.cdot.in/cdotweb/assets/img/cdot_logo_title.png" height="36" alt="Official C-DOT logo" />
+          <img src="https://www.cdot.in/cdotweb/assets/img/cdot_logo_title.png" width="44" height="44" alt="C-DOT logo" />
           <br/><strong>C-DOT</strong>
         </p>
       </td>
@@ -171,7 +171,7 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
     <tr>
       <td align="center">
         <p align="center">
-          <img src="https://www.bits-pilani.ac.in/wp-content/uploads/bits-pillani-white-2.webp" height="36" alt="Official BITS Pilani logo" />
+          <img src="https://admsn.bits-pilani.ac.in/images/Logo.png" width="44" height="44" alt="BITS Pilani official emblem" />
           <br/><strong>BITS Pilani</strong>
         </p>
       </td>
@@ -182,7 +182,7 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
     <tr>
       <td align="center">
         <p align="center">
-          <img src="https://genospark.in/favicon.ico" height="36" alt="Official GenoSpark icon" />
+          <img src="https://genospark.in/favicon.ico" width="44" height="44" alt="GenoSpark logo" />
           <br/><strong>Genospark</strong>
         </p>
       </td>
@@ -193,7 +193,7 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
     <tr>
       <td align="center">
         <p align="center">
-          <img src="https://iiita.ac.in/sites/default/files/iiita-logo_0.png" height="36" alt="Official IIIT Allahabad logo" />
+          <img src="https://it.iiita.ac.in/images/IIIT_logo_transparent.gif" width="44" height="44" alt="IIIT Allahabad official emblem" />
           <br/><strong>IIIT Allahabad</strong>
         </p>
       </td>
