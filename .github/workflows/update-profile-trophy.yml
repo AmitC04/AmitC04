@@ -1,0 +1,42 @@
+name: Update GitHub Profile Trophy
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/update-profile-trophy.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-trophy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate Matrix trophy SVG
+        uses: soulteary/github-profile-trophy-action@v1.3.0
+        with:
+          options: "username=AmitC04&theme=matrix&column=4&row=2&margin-w=10&margin-h=10&no-bg=true&no-frame=true"
+          path: assets/github-trophy.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
+
+      - name: Commit updated trophy SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-trophy.svg
+
+          if git diff --cached --quiet; then
+            echo "Trophy SVG is already up to date."
+          else
+            git commit -m "chore: update GitHub profile trophies"
+            git push
+          fi
