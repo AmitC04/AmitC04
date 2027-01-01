@@ -188,7 +188,7 @@ My experience includes deep learning research, LLM-powered RAG solutions, full-s
       </td>
       <td align="center">Next.js Intern</td>
       <td align="center">Hybrid</td>
-      <td align="center">2025–2026</td>
+      <td align="center">2025</td>
     </tr>
     <tr>
       <td align="center">
